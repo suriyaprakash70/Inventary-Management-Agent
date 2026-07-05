@@ -1,0 +1,203 @@
+.auth-screen {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  background: var(--bg-void);
+}
+
+/* ============ Left: animated warehouse visual ============ */
+.auth-visual {
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 30% 20%, #1A2440 0%, #0E1420 65%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 3rem;
+  border-right: 1px solid var(--border-subtle);
+}
+
+.grid-floor {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px);
+  background-size: 42px 42px;
+  mask-image: radial-gradient(ellipse at 50% 30%, black 20%, transparent 75%);
+}
+
+.scan-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--accent-amber) 20%, var(--accent-amber) 80%, transparent);
+  box-shadow: 0 0 16px 2px rgba(242, 183, 5, 0.7);
+  animation: sweep 4.5s ease-in-out infinite;
+  z-index: 3;
+}
+
+@keyframes sweep {
+  0%   { top: 8%; opacity: 0; }
+  8%   { opacity: 1; }
+  50%  { top: 88%; opacity: 1; }
+  58%  { opacity: 0; }
+  100% { top: 88%; opacity: 0; }
+}
+
+.rack {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 2.5rem;
+}
+.rack-shelf {
+  display: flex;
+  gap: 10px;
+}
+.crate {
+  width: 44px;
+  height: 34px;
+  border-radius: 4px;
+  background: var(--bg-surface-raised);
+  border: 1px solid var(--border-strong);
+  opacity: 0;
+  animation: crate-in 0.6s ease forwards;
+}
+.crate-amber { border-color: var(--accent-amber-dim); box-shadow: inset 0 0 0 1px rgba(242,183,5,0.15); }
+.crate-teal { border-color: var(--accent-teal-dim); box-shadow: inset 0 0 0 1px rgba(45,217,196,0.15); }
+
+@keyframes crate-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.hud {
+  position: relative;
+  z-index: 2;
+  border-top: 1px solid var(--border-subtle);
+  padding-top: 1.2rem;
+  margin-bottom: 1.8rem;
+}
+.hud-label {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  color: var(--text-muted);
+  margin: 0 0 0.3rem;
+}
+.hud-number {
+  font-size: 2.1rem;
+  font-weight: 500;
+  color: var(--accent-amber);
+  margin: 0 0 0.5rem;
+}
+.hud-row {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.hud-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+}
+.hud-dot-ok {
+  background: var(--accent-teal);
+  box-shadow: 0 0 6px var(--accent-teal);
+  animation: pulse 1.6s ease-in-out infinite;
+}
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+.visual-copy {
+  position: relative;
+  z-index: 2;
+}
+.visual-copy h1 {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  margin: 0 0 0.4rem;
+  letter-spacing: -0.01em;
+}
+.visual-copy p {
+  color: var(--text-secondary);
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+/* ============ Right: form panel ============ */
+.auth-form-panel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+.auth-form-wrap {
+  width: 100%;
+  max-width: 380px;
+}
+.auth-brand-mobile {
+  display: none;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-display);
+  font-weight: 600;
+  margin-bottom: 2rem;
+}
+.brand-mark {
+  background: var(--accent-amber);
+  color: #16110a;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 0.8rem;
+  padding: 0.3rem 0.5rem;
+  border-radius: 6px;
+}
+
+.auth-title {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  margin: 0 0 0.4rem;
+}
+.auth-subtitle {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  margin: 0 0 1.8rem;
+  line-height: 1.5;
+}
+
+.auth-submit {
+  width: 100%;
+  margin-top: 0.4rem;
+}
+
+.auth-switch {
+  margin-top: 1.6rem;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  text-align: center;
+}
+.auth-switch a {
+  color: var(--accent-amber);
+  font-weight: 600;
+}
+
+@media (max-width: 860px) {
+  .auth-screen {
+    grid-template-columns: 1fr;
+  }
+  .auth-visual {
+    display: none;
+  }
+  .auth-brand-mobile {
+    display: flex;
+  }
+}

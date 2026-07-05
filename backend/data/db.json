@@ -1,0 +1,126 @@
+{
+  "users": [],
+  "products": [
+    {
+      "id": "ec5689dd-3c5c-4d08-b220-a3455afc6995",
+      "name": "Wireless Mouse",
+      "sku": "ELEC-001",
+      "category": "Electronics",
+      "quantity": 45,
+      "unitPrice": 12.99,
+      "lowStockThreshold": 15,
+      "supplier": "TechSource Inc.",
+      "createdAt": "2026-07-04T19:02:02.540Z",
+      "updatedAt": "2026-07-04T19:02:02.540Z"
+    },
+    {
+      "id": "95bd3243-061b-487a-a0a0-8507a6e95a49",
+      "name": "Mechanical Keyboard",
+      "sku": "ELEC-002",
+      "category": "Electronics",
+      "quantity": 8,
+      "unitPrice": 49.99,
+      "lowStockThreshold": 10,
+      "supplier": "TechSource Inc.",
+      "createdAt": "2026-07-04T19:02:02.540Z",
+      "updatedAt": "2026-07-04T19:02:02.540Z"
+    },
+    {
+      "id": "7876c85c-714b-4672-b396-a440df6130d6",
+      "name": "USB-C Cable 2m",
+      "sku": "ELEC-003",
+      "category": "Electronics",
+      "quantity": 120,
+      "unitPrice": 5.5,
+      "lowStockThreshold": 30,
+      "supplier": "CableWorks",
+      "createdAt": "2026-07-04T19:02:02.540Z",
+      "updatedAt": "2026-07-04T19:02:02.540Z"
+    },
+    {
+      "id": "448eafb7-f308-478c-9672-cff550545af0",
+      "name": "A4 Paper Ream",
+      "sku": "OFF-001",
+      "category": "Office Supplies",
+      "quantity": 6,
+      "unitPrice": 4.25,
+      "lowStockThreshold": 20,
+      "supplier": "PaperPlus",
+      "createdAt": "2026-07-04T19:02:02.540Z",
+      "updatedAt": "2026-07-04T19:02:02.540Z"
+    },
+    {
+      "id": "140322bf-e158-4ec5-81e7-9a26176f9f99",
+      "name": "Ballpoint Pens (Box of 12)",
+      "sku": "OFF-002",
+      "category": "Office Supplies",
+      "quantity": 60,
+      "unitPrice": 3.1,
+      "lowStockThreshold": 15,
+      "supplier": "PaperPlus",
+      "createdAt": "2026-07-04T19:02:02.540Z",
+      "updatedAt": "2026-07-04T19:02:02.540Z"
+    },
+    {
+      "id": "10e84a2c-7f7c-43f9-a447-a9641e39d488",
+      "name": "Stapler",
+      "sku": "OFF-003",
+      "category": "Office Supplies",
+      "quantity": 0,
+      "unitPrice": 6.75,
+      "lowStockThreshold": 5,
+      "supplier": "PaperPlus",
+      "createdAt": "2026-07-04T19:02:02.540Z",
+      "updatedAt": "2026-07-04T19:02:02.540Z"
+    },
+    {
+      "id": "c949e00c-50a5-479a-a200-215d4e3a24ed",
+      "name": "Office Chair",
+      "sku": "FUR-001",
+      "category": "Furniture",
+      "quantity": 14,
+      "unitPrice": 89,
+      "lowStockThreshold": 5,
+      "supplier": "ComfortSeating Co.",
+      "createdAt": "2026-07-04T19:02:02.540Z",
+      "updatedAt": "2026-07-04T19:02:02.540Z"
+    },
+    {
+      "id": "67894501-cb9b-4a1a-bc5a-a48417bcceb8",
+      "name": "Standing Desk",
+      "sku": "FUR-002",
+      "category": "Furniture",
+      "quantity": 3,
+      "unitPrice": 210,
+      "lowStockThreshold": 4,
+      "supplier": "ComfortSeating Co.",
+      "createdAt": "2026-07-04T19:02:02.540Z",
+      "updatedAt": "2026-07-04T19:02:02.540Z"
+    },
+    {
+      "id": "bb46ed93-7534-4532-a232-68bf28565abb",
+      "name": "LED Desk Lamp",
+      "sku": "ELEC-004",
+      "category": "Electronics",
+      "quantity": 22,
+      "unitPrice": 15.4,
+      "lowStockThreshold": 10,
+      "supplier": "BrightHome",
+      "createdAt": "2026-07-04T19:02:02.540Z",
+      "updatedAt": "2026-07-04T19:02:02.540Z"
+    },
+    {
+      "id": "9ffb0051-8468-4bde-874f-75fedf4c394c",
+      "name": "Whiteboard Markers (Pack of 4)",
+      "sku": "OFF-004",
+      "category": "Office Supplies",
+      "quantity": 9,
+      "unitPrice": 7.2,
+      "lowStockThreshold": 10,
+      "supplier": "PaperPlus",
+      "createdAt": "2026-07-04T19:02:02.540Z",
+      "updatedAt": "2026-07-04T19:02:02.540Z"
+    }
+  ],
+  "transactions": []
+}
